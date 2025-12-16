@@ -1,0 +1,35 @@
+.formSection {
+  background: #f8f9fa;
+  padding: 4rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .formSection {
+    padding: 6rem 3rem;
+  }
+}
+
+.formContainer {
+  background: #fff;
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+  padding: 2rem 1.5rem;
+}
+
+.formContainer h2 {
+  font-family: 'Poppins', sans-serif;
+  margin-bottom: 1.5rem;
+}
+
+.formContainer .form-label {
+  font-weight: 600;
+}
+
+.formContainer .btn-primary {
+  background: linear-gradient(90deg, #1668c1 0%, #1cb5e0 100%);
+  border: none;
+  padding: 0.75rem 2rem;
+  font-size: 1rem;
+}
+.formContainer .btn-primary:hover {
+  background: linear-gradient(90deg, #14559e 0%, #18a3c5 100%);
+}

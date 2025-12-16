@@ -1,0 +1,207 @@
+/* =============================================================================
+   globals.css — Multi-Impresos (Bootstrap)
+   Archivo central de estilos globales
+   ============================================================================= */
+
+/* ==== Librerías externas ==== */
+@import 'keen-slider/keen-slider.min.css';
+
+/* ==== Variables globales ==== */
+:root {
+  /* Layout & UI */
+  --navbar-height: 60px;
+  --glass: blur(10px);
+
+  /* Tipografía */
+  --font-sans: 'Poppins', sans-serif;
+
+  /* Colores */
+  --brand: #0056b3;
+  --ink: #0f172a;
+  --muted: #475569;
+  --bg: #f6f8fb;
+}
+
+/* ==== Ajuste global scroll offset ==== */
+html {
+  scroll-padding-top: 80px; /* iguala la altura del navbar */
+}
+
+/* ==== Reset básico ==== */
+html, body {
+  overflow-x: hidden;
+}
+
+/* ==== Tipografía global ==== */
+body {
+  font-family: var(--font-sans);
+}
+
+/* =============================================================================
+   Secciones custom y overrides
+   ============================================================================= */
+
+/* Placeholder visual para carrusel cuando no hay imágenes */
+.carousel-placeholder {
+  background: linear-gradient(135deg, #e3f2fd, #bbdefb);
+  height: clamp(380px, 65vh, 640px);
+  border-radius: 0.5rem;
+  margin: 2rem auto;
+  max-width: 1200px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #555;
+  font-size: 1.25rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+/* Overrides puntuales */
+.custom-card {
+  border-radius: 1rem;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.05);
+}
+
+.btn-cta {
+  background: linear-gradient(90deg, #1668c1 0%, #1cb5e0 100%);
+  color: #fff;
+}
+.btn-cta:hover,
+.btn-cta:focus {
+  background: linear-gradient(90deg, #14559e 0%, #18a3c5 100%);
+}
+
+/* ================================
+   Hide logo en móvil (≤576px)
+   ================================ */
+@media (max-width: 576px) {
+  .hide-on-mobile {
+    display: none !important;
+  }
+}
+
+/* ================================
+   Mobile Navbar Collapsed Styles
+   ================================ */
+@media (max-width: 991px) {
+  .navbar-collapse {
+    position: absolute;
+    top: var(--navbar-height);
+    left: 0;
+    width: 100%;
+    background: #fff;
+    padding: 1rem 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    z-index: 1000;
+  }
+
+  .navbar-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+  }
+
+  .navbar-nav .nav-link {
+    padding: 0.75rem 1.5rem;
+    color: #333 !important;
+    font-weight: 600;
+  }
+
+  .navbar-toggler {
+    border: none;
+    background: transparent !important;
+  }
+  .navbar-toggler-icon {
+    width: 2.5rem;
+    height: 2.5rem;
+    background-size: 2.5rem 2.5rem;
+  }
+}
+
+/* Navbar personalizado */
+.navbar-custom {
+  background: linear-gradient(to right, #00afef 0%, #004ea2 100%);
+  padding: 0.75rem 1rem;
+}
+
+/* Toggler icon blanco */
+.navbar-custom .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3e%3cpath stroke='rgba%28255,255,255,0.9%29' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/ %3e%3c/svg%3e");
+}
+
+/* Links blancos con hover */
+.navbar-custom .nav-link {
+  color: #fff;
+  font-weight: 500;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+.navbar-custom .nav-link:hover,
+.navbar-custom .nav-link:focus {
+  color: #ffd700;
+}
+
+/* Botón CTA secundario */
+.btn-cta {
+  color: #004ea2 !important;
+  background: #fff !important;
+  border: none !important;
+  padding: 0.5rem 1rem;
+  border-radius: 0.5rem;
+  font-weight: 600;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+.btn-cta:hover { background: #f0f0f0 !important; transform: translateY(-2px); }
+
+/* Ajustes mobile: menú desplegado */
+@media (max-width: 991px) {
+  .navbar-custom .navbar-collapse {
+    background: #fff;
+    margin: 0 -1rem;
+    padding: 1rem;
+  }
+  .navbar-custom .nav-link {
+    color: #004ea2 !important;
+    text-transform: none;
+  }
+  .navbar-custom .nav-link:hover { color: #002f6c !important; }
+}
+
+/* Override Toggler Icon */
+.navbar-custom .navbar-toggler { border: none; }
+.navbar-custom .navbar-toggler-icon {
+  background-image: url("data:image/svg+xml;charset=utf8,%3Csvg viewBox='0 0 30 30' xmlns='http://www.w3.org/2000/svg'%3E%3Cpath stroke='%23ffffff' stroke-width='2' stroke-linecap='round' stroke-miterlimit='10' d='M4 7h22M4 15h22M4 23h22'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 1.5rem 1.5rem;
+}
+
+/* Logo sin fondo */
+.company-logo { background: transparent !important; mix-blend-mode: multiply; }
+
+/* =============================================================================
+   Single-scrollbar (evitar doble scrollbar en páginas como Empaques/Publicomercial)
+   ============================================================================= */
+
+/* Que el scroll vertical lo maneje SOLO el documento */
+html, body {
+  height: auto;
+  overflow-y: auto;
+}
+
+/* Garantizar altura mínima del app container */
+html, body, #__next {
+  min-height: 100%;
+}
+
+/* Evitar scroll interno en contenedores de página */
+main, .page, .wrapper, .content, section {
+  overflow: visible !important;
+  max-height: none !important;
+}
+
+/* Sugerencia para pantallas móviles: usar svh en vez de 100vh si necesitas full-viewport */
+@supports (height: 100svh) {
+  .min-100vh { min-height: 100svh; }
+}

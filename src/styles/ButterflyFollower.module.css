@@ -1,0 +1,9 @@
+.butterfly {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;       /* permite hacer click “a través” */
+  will-change: transform;     /* optimiza el render */
+  transition: transform 0.1s ease-out; /* movimiento más suave */
+  z-index: 9999;              /* encima de todo */
+}

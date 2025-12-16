@@ -1,0 +1,130 @@
+/* styles/Cotizaciones.css */
+
+
+
+/* Contenedor principal centrado y con padding generoso */
+.formContainer {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+/* Sección de selección de servicio */
+.quoteSection {
+  text-align: center;
+  margin: 6rem 0 2.5rem;      /* subimos margin-top para despegar del header */
+  scroll-margin-top: 80px;    /* si usas anclas, este offset evita que se tape */
+}
+.quoteSection h2 {
+  font-size: 1.75rem;
+  color: #333;
+  margin-bottom: 1rem;
+}
+/* Botones de selección */
+.quoteSection .btn-group .btn {
+  min-width: 140px;
+  padding: 0.75rem 1.25rem;
+  border-radius: 4px;
+  font-weight: 600;
+  transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+.quoteSection .btn-group .btn:hover {
+  transform: translateY(-2px);
+}
+
+/* Estado seleccionado */
+.quoteSection .btn-primary {
+  background: linear-gradient(135deg, #0052D4, #4364F7);
+  border: none;
+  color: #fff;
+}
+.quoteSection .btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* Estado no seleccionado */
+.quoteSection .btn-outline-primary {
+  color: #4364F7;
+  border-color: #4364F7;
+}
+.quoteSection .btn-outline-primary:hover {
+  background: #4364F7;
+  color: #fff;
+}
+
+/* Tarjeta general del formulario */
+.formCard {
+  background: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 24px rgba(0,0,0,0.1);
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Encabezados de sección con barra lateral */
+.formCard h4 {
+  position: relative;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+}
+.formCard h4::before {
+  content: '';
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 60%;
+  background: #4364F7;
+}
+
+/* Inputs y selects con foco de color */
+.formControl:focus,
+.formSelect:focus {
+  border-color: #4364F7;
+  box-shadow: 0 0 0 0.2rem rgba(67,100,247,0.25);
+}
+
+/* Botón de envío redondeado y con transición */
+.btnSubmit {
+  background: linear-gradient(135deg, #0052D4, #4364F7);
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 999px;
+  font-size: 1rem;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.btnSubmit:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 24px rgba(67,100,247,0.25);
+}
+
+/* Centramos el captcha */
+.recaptchaWrapper {
+  display: flex;
+  justify-content: center;
+  margin: 2rem 0;
+}
+
+/* Mensajes de alerta con margen */
+.alert {
+  margin-top: 1rem;
+}
+
+/* Estilo de Service card  - SELECCION DE SERVICIOS */
+.serviceCard {
+  cursor: pointer;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 1px solid #e0e0e0;
+  border-radius: 0.75rem;
+}
+.serviceCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+}
+.selected {
+  border-color: #0d6efd; /* bootstrap primary */
+  box-shadow: 0 0 0 3px rgba(13, 110, 253, 0.25);
+}

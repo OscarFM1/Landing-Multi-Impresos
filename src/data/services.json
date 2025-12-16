@@ -1,0 +1,26 @@
+[
+  {
+    "id": "editorial",
+    "title": "Editorial",
+    "description": "Distribuidor de libros impresos bajo demanda. Partners en la principal distribuidora para la comercialización, distribución e impresión de libros bajo demanda en países de habla hispana, con librerías conectadas y plantas de producción en Colombia, España, Portugal, Argentina, Perú, Ecuador, Uruguay, Brasil y Estados Unidos.\n\nSolicita las impresiones que necesites sin tirada mínima o pon tus libros disponibles para las principales librerías del mundo hispanohablante.",
+    "icon": "/images/icons/icono_editorial.png"
+  },
+  {
+    "id": "gran-formato",
+    "title": "Gran Formato",
+    "description": "Soluciones de impresión de gran formato de alto impacto. Contamos con tecnología de punta y materiales de primera calidad para producir lonas, banners, murales, vinilos decorativos, rotulación vehicular y señalética corporativa totalmente personalizables.\n\nNuestros acabados profesionales y la durabilidad de nuestros insumos garantizan resultados que destacan en espacios interiores y exteriores, captando la atención de tu público objetivo y posicionándote estratégicamente en el mercado actual.",
+    "icon": "/images/icons/icono_gran_formato.png"
+  },
+  {
+    "id": "publicomercial",
+    "title": "Publicomercial",
+    "description": "Impresión de materiales de marketing. Empresas de todos los tamaños e industrias confían en nuestro equipo experimentado para diseñar y producir exhibidores de piso y mostrador, wobblers, calcomanías, displays acrílicos, material POP, stoppers y banners de interior.\n\nGracias a nuestros acabados profesionales y materiales de alta resistencia, maximizamos la visibilidad de tu marca en el punto de venta, mejoramos la experiencia de compra y nos ajustamos a tus objetivos y presupuesto.",
+    "icon": "/images/icons/icono_publicomercial.png"
+  },
+  {
+    "id": "empaques",
+    "title": "Empaques",
+    "description": "Soluciones de empaque personalizadas y sostenibles. Diseñamos y producimos cajas rígidas y corrugadas, bolsas, etiquetas y envoltorios flexibles con impresiones de alta resolución y materiales de primera calidad para proteger y realzar tus productos.\n\nNuestras propuestas integran innovación, eficiencia y prácticas ecoamigables, optimizando la experiencia del cliente y adaptándose a tus necesidades y presupuesto.",
+    "icon": "/images/icons/icono_empaques.png"
+  }
+]

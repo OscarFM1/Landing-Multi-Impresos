@@ -1,0 +1,161 @@
+/* src/styles/Header.module.css */
+
+/* — Navbar base & scroll — */
+.navbar {
+  position: fixed;
+  top: 0; left: 0; right: 0;
+  display: flex !important;
+  align-items: center;
+  height: 3.5rem;
+  background: transparent;
+  transition: background 0.3s, backdrop-filter 0.3s;
+  z-index: 1100;
+}
+.navbar.scrolled {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+}
+
+/* — Inner flex container — */
+.headerInner {
+  display: flex;
+  align-items: center;   /* centra verticalmente */
+  width: 100%;
+  padding: 0 2rem;
+}
+
+/* — Brand & logo — */
+.brand {
+  padding: 0;
+  margin-right: auto;    /* empuja todo lo demás hacia la derecha */
+}
+.logoWrapper {
+  margin: 0;             /* elimina márgenes que desalinean */
+}
+.logo {
+  display: block;
+  width: 300px;          /* ajusta según tu diseño */
+  height: auto;
+  
+}
+
+/* — Hamburger toggle — */
+.navbar-toggler {
+  border: none;
+  margin-left: auto;     /* empuja el toggle al extremo derecho */
+  padding: 0.25rem 0.75rem;
+}
+.navbar-toggler-icon {
+  /* líneas en blanco para fondo oscuro/transparente */
+  filter: invert(100%);
+}
+
+/* — Mobile menu (collapse) — */
+.collapse {
+  position: absolute;
+  top: 3.5rem;   /* justo debajo de la navbar */
+  right: 0;      /* anclado a la derecha */
+  left: auto;
+  width: 75%;
+  max-width: 300px;
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(5px);
+  padding: 1rem 0;
+  z-index: 1000;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end; /* links alineados a la derecha */
+}
+
+/* — Nav links — */
+.navLink {
+  position: relative;
+  margin: 0.5rem 0;
+  padding: 0.5rem 0.75rem;
+  font-weight: 500;
+  color: #979696 !important;
+  cursor: pointer;
+  transition: color 0.2s;
+  text-align: right;
+}
+.navbar.scrolled .navLink {
+  color: #0056b3 !important;
+}
+.navLink:hover {
+  color: #0056b3 !important;
+}
+
+/* — Underline animation — */
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0; left: 50%;
+  width: 0; height: 2px;
+  background: #0056b3;
+  transition: width 0.3s ease, left 0.3s ease;
+}
+.navLink:hover::after,
+.active::after {
+  left: 10%;
+  width: 80%;
+}
+
+/* — CTA button — */
+.cta {
+  background: #0056b3 !important;
+  color: #fff !important;
+  border-radius: 2rem;
+  padding: 0.5rem 1.5rem;
+  transition: background 0.3s, transform 0.2s;
+}
+.cta:hover {
+  background: #003394 !important;
+  transform: translateY(-2px);
+}
+
+/* — Floating CTA (mobile) — */
+.floatingCta {
+  position: fixed;
+  bottom: 1.5rem; right: 1.5rem;
+  width: 3.5rem; height: 3.5rem;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1200;
+}
+.floatingCta span {
+  font-size: 0.75rem;
+  text-align: center;
+  line-height: 1rem;
+}
+
+/* — Desktop overrides — */
+@media (min-width: 992px) {
+  .navbar-toggler {
+    display: none;
+  }
+  .collapse {
+    position: static;
+    background: transparent;
+    padding: 0;
+    display: flex !important;
+    flex-direction: row;
+    justify-content: flex-end;
+    width: auto;
+    max-width: none;
+  }
+  .navLink {
+    margin: 0 0.75rem;
+    text-align: left;
+  }
+}
+
+
+/* Ajuste fino de posición del logo */
+.logoWrapper {
+  position: relative;
+  right: 1.5rem;  /* mueve hacia la derecha */
+  top: 0.1rem;   /* baja un poco */
+}

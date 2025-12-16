@@ -1,0 +1,157 @@
+/* ===== Hero ===== */
+.heroSection {
+  position: relative;
+  height: 40vh;
+  background: url('/images/contact-hero.avif') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.heroSection::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.4);
+}
+.heroOverlay {
+  position: relative;
+  text-align: center;
+  padding: 0 1rem;
+  z-index: 1;
+}
+/* Forzar texto blanco */
+.heroOverlay h1,
+.heroOverlay p {
+  color: #fff !important;
+  opacity: 1 !important;
+  text-shadow: none;
+}
+
+.heroOverlay h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2.5rem;
+  margin-bottom: 0.5rem;
+}
+.heroOverlay p {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.1rem;
+}
+
+
+/* ===== Contact Grid ===== */
+.contactSection {
+  padding: 3rem 1rem;
+}
+@media (min-width: 992px) {
+  .contactSection {
+    padding: 4rem 2rem;
+  }
+}
+.contactGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 992px) {
+  .contactGrid {
+    grid-template-columns: 2fr 1fr;
+  }
+}
+
+/* ===== Form Card ===== */
+.formCard {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.08);
+  border: none;
+}
+.formControl {
+  border-radius: 0.75rem;
+  padding: 1rem;
+  font-family: 'Roboto', sans-serif;
+}
+.formControl:focus {
+  box-shadow: 0 0 0 0.3rem rgba(0,86,179,0.3);
+  border-color: #0056b3;
+}
+.submitBtn {
+  background: linear-gradient(135deg,#0056b3 0%,#4a90e2 100%);
+  color: #fff;
+  border: none;
+  border-radius: 2rem;
+  padding: 0.75rem;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+.submitBtn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 30px rgba(0,86,179,0.4);
+}
+
+/* ===== Otras Vías Card ===== */
+.infoCard {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+  border: none;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.infoCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+}
+.infoCard > .card-body > h4 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 1.5rem;
+  color: #003366;
+  text-align: center;
+}
+.infoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.infoList li {
+  display: flex;
+  align-items: center;
+  margin-bottom: 1.25rem;
+}
+.infoList li:last-child {
+  margin-bottom: 0;
+}
+.infoIcon {
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #0056b3;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  margin-right: 1rem;
+  transition: background 0.3s;
+}
+.infoIcon:hover {
+  background: #004080;
+}
+.infoText {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #333;
+}
+.infoText a {
+  color: #0056b3;
+  text-decoration: none;
+  font-weight: 500;
+  transition: color 0.2s;
+}
+.infoText a:hover {
+  color: #003366;
+  text-decoration: underline;
+}

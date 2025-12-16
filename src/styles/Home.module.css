@@ -1,0 +1,198 @@
+/* src/styles/Home.module.css */
+
+/* === Hero Carousel === */
+.heroCarouselSection {
+  position: relative;
+  margin-top: var(--navbar-height);
+  height: 60vh;
+  overflow: hidden;
+  margin-bottom: 2rem; /* espacio para que se vea el contenido debajo */
+}
+
+/* Aplica al carousel de Bootstrap dentro de .heroCarouselSection */
+.heroCarouselSection :global(.carousel-inner),
+.heroCarouselSection :global(.carousel-item),
+.heroCarouselSection .heroSlide {
+  height: 100%;
+  width: 100%;
+}
+
+.heroSlide {
+  position: relative;
+  height: 100%;
+}
+
+/* Ajusta la imagen: menos offset y cubre justo un poco más */
+.heroImg {
+  position: absolute;
+  top: -2%;   /* menos desplazamiento */
+  left: 0;
+  width: 100%;
+  height: 104%; /* un poco más que 100% para cubrir bordes */
+  object-fit: cover;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.35),
+    rgba(0, 0, 0, 0.1)
+  );
+  z-index: 1;
+}
+
+/* Centra el contenido en el slide */
+.heroContent {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 2;
+  text-align: center;
+  color: #fff;
+  max-width: 600px;
+  padding: 0 1rem;
+}
+
+.heroContent h1 {
+  font-size: 2.5rem;
+  margin-bottom: 0.75rem;
+}
+
+.heroContent p {
+  font-size: 1rem;
+  margin-bottom: 1.25rem;
+}
+
+.heroContent button {
+  padding: 0.75rem 1.5rem;
+  font-size: 1rem;
+}
+
+/* Oculta la “barra azul” decorativa en slides sin CTA */
+.heroContent[data-has-cta="false"]::after {
+  display: none !important;
+}
+
+/* === Servicios Section === */
+.servicesSection {
+  padding-top: 3rem;
+  padding-bottom: 3rem;
+}
+
+/* === Estadísticas === */
+.statsSection {
+  background: #f7f9fc;
+  padding: 4rem 0;
+}
+
+.statCard {
+  border: none;
+  border-radius: 1rem;
+  background: #ffffff;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.statCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.08);
+}
+
+.iconWrapper {
+  width: 72px;
+  height: 72px;
+  margin: 0 auto 1rem;
+  background: linear-gradient(135deg, #0d6efd, #6610f2);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+}
+
+.statCard h3 {
+  font-size: 2.25rem;
+  color: #0d6efd;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+.statCard p {
+  margin: 0;
+  font-size: 1rem;
+  color: #6c757d;
+}
+
+/* === Sección de Clientes === */
+.clientSection {
+  background: #ffffff;
+  padding: 3rem 0;
+}
+
+.clientContainer {
+  background: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  padding: 2rem 1rem;
+}
+
+/* Evita que el carousel de logos quede recortado */
+.clientSection :global(.carousel-inner),
+.clientSection :global(.carousel-item) {
+  height: auto;
+}
+
+.carouselIcon {
+  color: #0d6efd;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 50%;
+  padding: 0.5rem;
+  width: 2.5rem;
+  height: 2.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.carousel-indicators li {
+  background-color: #0d6efd;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 6px;
+}
+
+.carousel-indicators .active {
+  background-color: #6610f2;
+}
+
+.logoImg {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* BackGround Statistics */
+.statsSection {
+  position: relative;
+  background: url('/images/bg-stats.jpg') center/cover no-repeat;
+  padding: 4rem 0;
+  color: white;
+}
+
+.statsSection::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 0;
+}
+
+.statsSection h2,
+.statsSection p,
+.statsSection h3 {
+  position: relative;
+  z-index: 1;
+}

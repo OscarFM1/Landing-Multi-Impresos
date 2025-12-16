@@ -1,0 +1,164 @@
+/* src/styles/GranFormato.module.css */
+
+/* ===== Hero con imagen de fondo ===== */
+.heroBg {
+  position: relative;
+  height: 60vh;
+  background-image: url('/images/Gran_formato7.avif');
+  background-repeat: no-repeat;
+  background-position: center 40%;
+  background-size: cover;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.heroBg::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,0.5);
+  z-index: 0;
+}
+.heroOverlay {
+  position: relative;
+  z-index: 1;
+  text-align: center;
+  color: #fff;
+}
+.heroOverlay h1 {
+  font-family: 'Poppins', sans-serif;
+  font-size: 3rem;
+  margin-bottom: 0.5rem;
+  text-shadow: 0 2px 8px rgba(0,0,0,0.7);
+}
+.heroOverlay p {
+  font-size: 1.25rem;
+  opacity: 0.9;
+  text-shadow: 0 1px 6px rgba(0,0,0,0.6);
+}
+
+/* ===== Descripción ===== */
+.descriptionSection {
+  background: #fff;
+  padding: 4rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .descriptionSection {
+    padding: 6rem 3rem;
+  }
+}
+.descriptionText {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: #232931;
+  max-width: 800px;
+  margin: 0 auto;
+  text-align: justify;
+}
+
+/* ===== Features ===== */
+.featuresSection {
+  background: #f9fafb;
+  padding: 4rem 1.5rem;
+}
+@media (min-width: 768px) {
+  .featuresSection {
+    padding: 6rem 3rem;
+  }
+}
+.featuresTitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  text-align: center;
+  color: #004e92;
+  margin-bottom: 2rem;
+}
+@media (min-width: 768px) {
+  .featuresTitle {
+    font-size: 2.5rem;
+  }
+}
+.featuresGrid {
+  display: grid;
+  gap: 2rem;
+  grid-template-columns: 1fr;
+}
+@media (min-width: 768px) {
+  .featuresGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+@media (min-width: 1200px) {
+  .featuresGrid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+.featureCard {
+  background: #fff;
+  border-radius: 1rem;
+  padding: 2rem 1.5rem;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.featureCard:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 24px rgba(0,0,0,0.1);
+}
+.featureImageContainer {
+  width: 100%;
+  height: 200px;
+  margin-bottom: 1rem;
+  overflow: hidden;
+  border-radius: 1rem;
+}
+.featureImage {
+  object-fit: cover;
+  width: 100%;
+  height: 100%;
+}
+.featureTitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 1.25rem;
+  color: #004e92;
+  margin-bottom: 0.5rem;
+}
+.featureDesc {
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  color: #555;
+  line-height: 1.6;
+  text-align: justify;
+}
+
+/* ===== CTA ===== */
+.ctaSection {
+  background: linear-gradient(135deg, #1e6fd3 0%, #0056b3 100%);
+  padding: 6rem 1.5rem;
+  text-align: center;
+}
+.ctaTitle {
+  font-family: 'Poppins', sans-serif;
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+.ctaButton {
+  display: inline-block;
+  background: #fff;
+  color: #1e6fd3;
+  padding: 0.75rem 2rem;
+  border-radius: 2rem;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+.ctaButton:hover {
+  background: #e6f7ff;
+  transform: translateY(-2px);
+}
